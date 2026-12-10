@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Receta de humita en chala</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
   <link rel="stylesheet" href="./css/estilos.css">
 </head>
 <body>
@@ -18,67 +19,120 @@
 </div>
 </header>
 <nav>
+  <button onclick="cambiarContraste()">Cambiar contraste</button>
 <a target="_blank" href="contactos.html"><button type="button" name="button">contactos</button></a>
 </nav>
 <audio controls src="./musica/jazz.alex.morgan.mp3"></audio>
   <p>La humita en chala es un plato tradicional del noroeste argentino (Jujuy, Salta, Tucumán y Catamarca).</p>
-  <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d4127654.380887972!2d-65.08479954413755!3d-26.109229031113646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2sar!4v1790468697679!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
   <p>esta comida se hace con choclo, zapallo, cebolla, morrón y queso,  todo envuelto y cocido dentro de las propias hojas del choclo (chalas).</p>
-  <img src="https://tourdesabores.com/wp-content/uploads/2024/11/Captura-de-pantalla-2024-11-18-102112-1300x678.png" alt="imagen no encontrada">
-  <h2 class="azul">Ingredientes (13 humitas):</h2>
-  <section>
-  <ul>
-    <li>12 Choclos amarillos con sus chalas (hojas) limpias y sanas</li>
-    <li>1/2 Morrón rojo picado en pedazos chicos</li>
-    <li>Queso cremoso</li>
-    <li>2 Cucharadas de grasa pella o bovina (o en su defecto, manteca)</li>
-    <li>1 Puñado de albahaca picada</li>
-    <li>1 Cdta de sal fina</li>
-    <li>Azucar</li>
-
-  </ul>
-  <h2>Como prepararla:</h2>
-  <ol>
-    <li>Para arrancar vamos a lavar los choclos, después se corta en la base, retirando con cuidado las chalas ya que van a ser los "paquetitos" donde vamos a envolver la humita.</li>
-    <br>
-    <li>Luego de eso se saca del choclo todos los pelitos y se corta la punta, que es más dura. (es importante no tirar los marlos [hueso del choclo]).</li>
-    <br>
-    <li>Lo siguiente es desgranarlo. con un cuchillo se cortan tiras del grano.</li>
-    <br>
-    <li>Para el siguiente paso hay dos opciones: usar una procesadora multifunción (que suele dejar una textura un poco más gruesa) o usar una mixeadora (que deja una textura más suave).</li>
-    <br>
-    <li>Lo siguiente es rehogar la cebolla y el morrón. para esto se pueden usar 2 cucharadas de grasa bovina o pella, manteca o aceite. una vez que todo se pone en la sartén, se le pone un poco de sal. pasados unos minutos, se saca de la sartén y se agrega al choclo mixeado y se le pone un poco de albahaca.</li>
-    <br>
-    <li>Ahora se le agrega una cdta de azucar (o sal a gusto en caso de que se quiera salado).</li>
-    <br>
-    <li>Lo siguiente es agarrar las chalas que estén rotas o que sean más chicas. se agarran de forma vertical y se les hace un nudo en la parte de arriba, luego se rompe (también de forma vertical) para que queden dos partes unidas por el nudo. estas tiritas son las que se usan más tarde para atar las humitas.</li>
-    <br>
-    <li>Ahora empezamos a armar la humita. superponemos dos chalas y agregamos una cucharada grande de la mezcla justo en el centro del paquetito y se le agregan 3 o 4 cubitos de queso. en este paso es importante no llenar de más la humita porque el relleno podría salirse durante la cocción.</li>
-    <br>
-    <li>Ahora doblas los extremos, luego juntás los lados opuestos y terminás atandolo con las tiritas hechas previamente.</li>
-    <br>
-    <li>Ya para finalizar hay que cocinar las humitas. Para esto se pone a hervir agua en una olla y se agregan los marlos del choclo para que le de más sabor. luego se agregan las humitas, con cuidado de no romperlas. las humitas deben cocinarse por aproximadamente 50 minutos.
-      se puede saber que las humitas están listas cuando la chala cambia de color a uno medio amarillo.</li>
-    </ol>
-  </section>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/hmzxI-EuSBw?si=5WH8c1vNQlAKjJBR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  <div class="contenedor-principal">
+      <section class="section">
+        <div class="fotos">
+            <div class="foto"><img class="fotito" src="https://tourdesabores.com/wp-content/uploads/2024/11/Captura-de-pantalla-2024-11-18-102112-1300x678.png" alt="imagen no encontrada"></div>
+            <div class="foto"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSl5iiSm27nooODPcI2AugmA9uPU-FLIe0J9_pkE-zhhw&s=10" alt="imagen no disponible."></div>
+        </div>
+          <div class="ingredientes">
+                <h2 class="azul">Ingredientes (13 humitas):</h2>
+            <ul>
+              <li>12 Choclos amarillos con sus chalas (hojas) limpias y sanas</li>
+              <li>1/2 Morrón rojo picado en pedazos chicos</li>
+              <li>Queso cremoso</li>
+              <li>2 Cucharadas de grasa pella o bovina (o en su defecto, manteca)</li>
+              <li>1 Puñado de albahaca picada</li>
+              <li>1 Cdta de sal fina</li>
+              <li>Azucar</li>
+          </ul>
+        </div>
+          <div class="preparación">
+            <h2>Como prepararla:</h2>
+            <ol>
+              <li>Para arrancar vamos a lavar los choclos, después se corta en la base, retirando con cuidado las chalas ya que van a ser los "paquetitos" donde vamos a envolver la humita.</li>
+              <br>
+              <li>Luego de eso se saca del choclo todos los pelitos y se corta la punta, que es más dura. (es importante no tirar los marlos [hueso del choclo]).</li>
+              <br>
+              <li>Lo siguiente es desgranarlo. con un cuchillo se cortan tiras del grano.</li>
+              <br>
+              <li>Para el siguiente paso hay dos opciones: usar una procesadora multifunción (que suele dejar una textura un poco más gruesa) o usar una mixeadora (que deja una textura más suave).</li>
+              <br>
+              <li>Lo siguiente es rehogar la cebolla y el morrón. para esto se pueden usar 2 cucharadas de grasa bovina o pella, manteca o aceite. una vez que todo se pone en la sartén, se le pone un poco de sal. pasados unos minutos, se saca de la sartén y se agrega al choclo mixeado y se le pone un poco de albahaca.</li>
+              <br>
+              <li>Ahora se le agrega una cdta de azucar (o sal a gusto en caso de que se quiera salado).</li>
+              <br>
+              <li>Lo siguiente es agarrar las chalas que estén rotas o que sean más chicas. se agarran de forma vertical y se les hace un nudo en la parte de arriba, luego se rompe (también de forma vertical) para que queden dos partes unidas por el nudo. estas tiritas son las que se usan más tarde para atar las humitas.</li>
+              <br>
+              <li>Ahora empezamos a armar la humita. superponemos dos chalas y agregamos una cucharada grande de la mezcla justo en el centro del paquetito y se le agregan 3 o 4 cubitos de queso. en este paso es importante no llenar de más la humita porque el relleno podría salirse durante la cocción.</li>
+              <br>
+              <li>Ahora doblas los extremos, luego juntás los lados opuestos y terminás atandolo con las tiritas hechas previamente.</li>
+              <br>
+              <li>Ya para finalizar hay que cocinar las humitas. Para esto se pone a hervir agua en una olla y se agregan los marlos del choclo para que le de más sabor. luego se agregan las humitas, con cuidado de no romperlas. las humitas deben cocinarse por aproximadamente 50 minutos.
+                se puede saber que las humitas están listas cuando la chala cambia de color a uno medio amarillo.</li>
+              </ol>
+          </div>
+      </section>
+      <aside class="aside">
+        <div class="videos"><iframe width="330" height="225" src="https://www.youtube.com/embed/hmzxI-EuSBw?si=5WH8c1vNQlAKjJBR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+          <div class="videos"><iframe width="330" height="225" src="https://www.youtube.com/embed/fR4fLhcumqk" title="Cómo hacer HUMITA EN CHALA NORTEÑA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+          <div class="videos"><iframe width="330" height="225" src="https://www.youtube.com/embed/TTYRkHU6rKo" title="Diferencia entre tamal y humita en chala" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      </aside>
+  </div>
+  <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d4127654.380887972!2d-65.08479954413755!3d-26.109229031113646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2sar!4v1790468697679!5m2!1ses!2sar" width="300" height="225" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
     <h2 class="violeta">recetas similares</h2>
-    <a class="redirección1" target="_blank" href="https://numar.net/noticias/para-compartir-lo-delicioso-tamal-de-elote/">receta de tamal de elote</a>
-    <br>
-    <a class="redirección2" target="_blank" href="https://recetinas.com/pamonha/">receta de pamonha</a>
-    <br>
-    <a class="redirección3" target="_blank" href="https://www.paulinacocina.net/hallacas/34725">receta de hallaca</a>
-    <br>
-    <a class="redirección4" target="_blank" href="https://www.paulinacocina.net/pastel-de-choclo-hermosa-receta-chilena/13853">receta de Pastel de choclo</a>
+    <section>
+      <div class="container">
+        <div class="row row-cols-1 md:row-cols-2 lg:row-cols-4">
+          <div class="receta1">
+            <section class="card" style="max-width: 320px">
+  <img src="https://tse3.mm.bing.net/th/id/OIP.7Zyz_9af0KiomlT5vJ3bQQHaD4?r=0&pid=Api&h=220&P=0" class="card-img-top" alt="imagen no disponible">
+  <div class="card-body">
+    <h4 class="card-title">tamal de elote</h4>
+    <p class="card-text">es un plato típico de la gastronomía mexicana originario de la región de Tierra Caliente de los estados de Michoacán y Guerrero en México.</p>
+    <a target="_blank" href="https://numar.net/noticias/para-compartir-lo-delicioso-tamal-de-elote/" class="btn-solid theme-primary">ir la receta</a>
+  </div>
+</section>
+          </div>
+          <div class="receta2">
+            <section class="card" style="max-width: 320px">
+              <img src="https://tse1.mm.bing.net/th/id/OIP.WMnBTRQxfDCh1d5eJEvEJwHaE8?r=0&pid=Api&h=220&P=0" class="card-img-top" alt="imagen no disponible">
+              <div class="card-body">
+                <h4 class="card-title">pamonha</h4>
+                <p class="card-text"> plato brasileño, común en los estados del Nordeste y también en Goiás, Mato Grosso, Minas Gerais, Paraná, Rondônia, São Paulo y Tocantins.</p>
+                <a target="_blank" href="https://recetinas.com/pamonha/" class="btn-solid theme-primary">ir a la recetea</a>
+              </div>
+            </section>
+          </div>
+          <div class="receta3">
+            <section class="card" style="max-width: 320px">
+              <img src="https://tse4.mm.bing.net/th/id/OIP.vulma27JpQlP_ud_D7sW8AHaEK?r=0&pid=Api&h=220&P=0" class="card-img-top" alt="imagen no disponible">
+              <div class="card-body">
+                <h4 class="card-title">receta de hallaca</h4>
+                <p class="card-text">La hallaca es un paquete venezolano de masa de maíz, estrechamente asociado con la Navidad y su preparación familiar.</p>
+                <a target="_blank" href="https://www.paulinacocina.net/hallacas/34725" class="btn-solid theme-primary">ir a la receta</a>
+              </div>
+            </section>
+          </div>
+          <div class="receta4">
+            <section class="card" style="max-width: 320px">
+              <img src="https://tse4.mm.bing.net/th/id/OIP.VDuXXaiUD5C8E2THb9gPKwEsCe?r=0&pid=Api&h=220&P=0" class="card-img-top" alt="imagen no disponible">
+              <div class="card-body">
+                <h4 class="card-title">receta de pastel de choclo</h4>
+                <p class="card-text">El pastel de choclo es un plato sudamericano preparado con una pasta horneada de granos tiernos de choclo y, dependiendo del lugar donde se prepare, es dulce o salado, con relleno o sin relleno.</p>
+                <a target="_blank" href="https://www.paulinacocina.net/pastel-de-choclo-hermosa-receta-chilena/13853" class="btn-solid theme-primary">ir a la receta</a>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
     <footer>
-      <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d4127654.380887972!2d-65.08479954413755!3d-26.109229031113646!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2sar!4v1790468697679!5m2!1ses!2sar" width="300" height="225" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
     <div class="comunicación">
     <img class="redes" src="./imagenes/instalogo.jfif" alt="">
     <img class="redes" src="./imagenes/facelogo.jfif" alt="">
     <img class="redes" src="./imagenes/whatsapplogo.jfif" alt="">
     <img class="redes" src="./imagenes/youtubelogo.png" alt="">
   </div>
-    <p>contacto del desarrollador:</p>
+    <button onclick="copyright()" type="button" name="button">copyright ©</button>
   </footer>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+<script src="./js/script.js"></script>
   </body>
   </html>

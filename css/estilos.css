@@ -1,12 +1,20 @@
-h1 {color: tomato; text-align: center;text-decoration: underline; font-size: 40px;}
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap');
+h1 {
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+h1 {color: black; text-align: center;text-decoration: underline; font-size: 40px; font-weight: 600;transition:all .5s ease-in-out;}
 .azul {color: blue;}
 .violeta {color: violet}
 body {background-color: #B7EDED}
-img {width: 700px; /* El alto se ajusta automáticamente */
+.fotito {width: 700px; /* El alto se ajusta automáticamente */
   height: auto;}
+  .fotito:hover {filter: saturate(150%); transition:all .7s ease-in-out}
 p {font-size: 20px;}
 li {font-size: 20px;}
-h1:hover {color: blue; background-color: yellow}
+h1:hover {color: white; background-color: black;}
 .violeta:hover {background-color: yellow;color: tomato}
 .violeta {display: flex; justify-content: center;}
   .redirección1:hover {color:black; background-color: white}
@@ -18,3 +26,123 @@ h1:hover {color: blue; background-color: yellow}
 .logo {width: 130px; height: 120px;border-radius: 100%}
 footer {display: flex; justify-content: center; align-items: center; flex-wrap: wrap; justify-content: space-between; flex-wrap: wrap;}
 nav {background-color: blue; display: flex; justify-content: space-around; align-items: center;}
+.logo {transition: transform 3s ease; }
+.logo:hover {transform: rotate(360deg); box-shadow: 0px 0px 15px 15px green}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor-principal {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 10px;
+
+    width: 100%;
+
+}
+
+/* SECTION */
+.section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+    flex: 2;
+    min-width: 0;
+    padding: 10px;
+
+    border: 5px solid red;
+}
+
+/* INGREDIENTES */
+.ingredientes {
+    width: 100%;
+    min-height: 100px;
+    height: auto;
+
+    padding: 10px;
+    border: 5px solid #FA0080;
+}
+
+/* PREPARACIÓN */
+.preparación {
+    width: 100%;
+    min-height: 150px;
+    height: auto;
+
+    padding: 10px;
+    border: 5px solid orange;
+}
+
+/* FOTOS */
+.fotos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+
+    width: 100%;
+}
+
+/* CADA FOTO */
+.foto {
+  .foto:nth-child(1)
+    width: 35%;
+    min-width: 0;
+    border: 5px solid blue;
+}
+
+.foto img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ASIDE */
+.aside {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+
+    border: 5px solid blue;
+}
+
+/* VIDEOS */
+.videos {width: 100%; aspect-ratio: 16 / 9; border: 5px solid red;}
+.videos iframe {width: 100%; height: 100%; display: block; border: none;}
+/* OTROS ELEMENTOS MULTIMEDIA */
+img, iframe {max-width: 100%;}
+
+.alto-contraste {
+    background-color: #000000;
+    color: #ffffff;}
+
+/* Títulos y párrafos */
+.alto-contraste h1,
+.alto-contraste h2,
+.alto-contraste p {
+    color: #ffffff;}
+
+/* Tarjetas */
+.alto-contraste .card {
+    background-color: #333333;
+    color: #ffffff;
+    border: 1px solid #777777;}
+
+/* Textos dentro de las tarjetas */
+.alto-contraste .card h5,
+.alto-contraste .card p {
+    color: #ffffff;}
